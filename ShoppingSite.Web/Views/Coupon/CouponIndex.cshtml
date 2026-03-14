@@ -1,0 +1,41 @@
+﻿@model IEnumerable<CouponDTO>
+
+<div class="container">
+<div class="card shadow">
+    <div class="card-body">
+
+        <h4 class="card-title mb-3">Coupon List</h4>
+
+        <!-- Create Button -->
+            <a class="btn btn-primary mb-3" asp-controller="Coupon" asp-action="CouponCreate"><i class="bi bi-plus-circle"></i> Add New Coupon</a>
+
+        <!-- Table -->
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Coupon Code</th>
+                        <th>Discount Amount</th>
+                        <th>Minimum Amount</th>
+                        <th>Edit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        @foreach(var item in Model)
+                        {
+                            <tr>
+                                <td>@item.CouponCode</td>
+                                <td>₹@item.DisountAmount.ToString()</td>
+                                <td>@item.MinAmount.ToString("c")</td>
+                                <td>
+                                    <a class="btn btn-sm btn-danger" asp-controller="Coupon" asp-action="CouponDelete" asp-route-CouponId="@item.CouponId"><i class="bi bi-trash"></i></a>
+                                </td>
+                            </tr>
+                        }                                           
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+</div>

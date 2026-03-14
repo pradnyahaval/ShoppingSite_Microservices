@@ -1,0 +1,6 @@
+@ShoppingSite.Services.CouponAPI_HostAddress = http://localhost:5217
+
+GET {{ShoppingSite.Services.CouponAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

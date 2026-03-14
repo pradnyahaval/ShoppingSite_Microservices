@@ -1,0 +1,23 @@
+#build folders
+bin/
+obj/
+
+#app settings for development env
+appsettings.*.json
+
+#launch settings
+Properties/launchSettings.json
+
+#nuget packages
+packages/
+.nuget/
+
+#user file
+*.user
+
+#IDE settings
+.vs/
+
+# Ignore CSS/JS source maps
+*.css.map
+*.js.map

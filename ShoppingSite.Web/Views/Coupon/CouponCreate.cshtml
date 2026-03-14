@@ -1,0 +1,46 @@
+﻿@model CouponDTO
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow">
+                <div class="card-body">
+
+                    <h4 class="card-title mb-4">Create New Coupon</h4>
+
+                    <form asp-action="CouponCreate">
+
+                        <div class="mb-3">
+                            <label>Enter Coupon Code</label>
+                            <input asp-for="CouponCode" type="text" class="form-control">
+                            <span asp-validation-for="CouponCode" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                             <label>Enter Minimum Discout Amount</label>
+                             <input asp-for="MinAmount" type="number" class="form-control">
+                             <span asp-validation-for="CouponCode" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                             <label>Enter Discout Amount</label>
+                             <input asp-for="DisountAmount" type="number" class="form-control">
+                             <span asp-validation-for="CouponCode" class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-success" >Save Coupon</button>
+                        <a class="btn btn-secondary" asp-controller="Coupon" asp-action="CouponIndex"> Back to Coupon List</a>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial"></partial>
+}
